@@ -16,6 +16,8 @@ Petit site statique pour apprendre le suédois : chaque jour à **00:00, heure d
 | `app.js` | La logique : lecture du CSV, calcul du jour à Stockholm, compte à rebours, synthèse vocale |
 | `data/words.csv` | La « base de données » des 365 mots |
 | `scripts/validate_words.py` | Script de vérification du CSV |
+| `scripts/generate_audio.py` | Génère les fichiers audio de la voix suédoise (facultatif) |
+| `audio/` | Fichiers MP3 générés (facultatif) |
 | `.nojekyll` | Demande à GitHub Pages de servir les fichiers tels quels |
 
 ## Tester en local
@@ -107,7 +109,27 @@ La transcription est une approximation lisible par un francophone, pas de l'API 
 - `y` = « y » de *yeux* (le j suédois, `hej` → `HÈY`) ;
 - `ch` = son chuinté (sj, tj, k ou sk devant voyelle douce : `sju` → `CHU`, `köpa` → `CHEU-pa`).
 
-Le bouton 🔊 utilise la synthèse vocale du navigateur (Web Speech API) avec une voix suédoise. S'il n'y en a pas sur l'appareil, les boutons sont masqués et seule la transcription écrite reste. Pour avoir une voix suédoise : sur iPhone/Mac, *Réglages > Accessibilité > Contenu énoncé > Voix > Suédois* ; sur Android, installez le suédois dans les paramètres de synthèse vocale de Google ; sur Windows, ajoutez la langue suédoise (avec la voix) dans *Paramètres > Heure et langue*.
+### Voix suédoise enregistrée (recommandé)
+
+Sur beaucoup de téléphones (notamment Firefox sur Android), la synthèse vocale du navigateur lit le suédois avec une voix anglaise, ou pas du tout. Pour que tout le monde entende la même voix suédoise, le site peut jouer des fichiers MP3 pré-générés, rangés dans `audio/` :
+
+```bash
+python3 -m venv .venv-audio
+.venv-audio/bin/pip install piper-tts lameenc
+.venv-audio/bin/python -m piper.download_voices sv_SE-nst-medium --download-dir voices
+.venv-audio/bin/python scripts/generate_audio.py --voice voices/sv_SE-nst-medium.onnx
+```
+
+- [Piper](https://github.com/OHF-Voice/piper1-gpl) est un moteur de synthèse vocale libre qui tourne en local. La voix `sv_SE-nst-medium` a été entraînée par KBLab (Bibliothèque nationale de Suède) sur des données CC0.
+- Le script crée `audio/NNN-mot.mp3`, `audio/NNN-exemple.mp3` et `audio/manifest.json` (environ 10 Mo pour l'année). Committez le dossier `audio/`, mais pas `.venv-audio/` ni `voices/` (déjà exclus par `.gitignore`).
+- Après la modification d'un mot, relancez la même commande : seuls les fichiers modifiés sont régénérés. Tant que ce n'est pas fait, le site n'utilise pas l'ancien audio, et `validate_words.py` le signale.
+- Pour essayer sur quelques jours seulement : ajoutez `--only 1-10`.
+
+Si le dossier `audio/` est absent, le site se rabat sur la synthèse vocale de l'appareil (ci-dessous).
+
+### Synthèse vocale de l'appareil (repli)
+
+Le bouton 🔊 utilise la synthèse vocale du navigateur (Web Speech API), uniquement avec une voix suédoise. S'il n'y en a pas sur l'appareil, les boutons sont masqués et seule la transcription écrite reste : le site ne lit jamais avec une voix d'une autre langue. Pour voir quelles voix votre appareil propose, ajoutez `?voix` à l'adresse du site. Pour avoir une voix suédoise : sur iPhone/Mac, *Réglages > Accessibilité > Contenu énoncé > Voix > Suédois* ; sur Android, installez le suédois dans les paramètres de synthèse vocale de Google ; sur Windows, ajoutez la langue suédoise (avec la voix) dans *Paramètres > Heure et langue*.
 
 ## Choix des mots
 

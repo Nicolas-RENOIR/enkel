@@ -120,6 +120,24 @@ def main() -> int:
     if missing:
         errors.append(f"jours manquants : {missing[:20]}{' ...' if len(missing) > 20 else ''}")
 
+    # Fichiers audio (facultatifs) : signale ceux qui ne correspondent plus au CSV
+    manifest_path = path.parent.parent / "audio" / "manifest.json"
+    if manifest_path.exists() and not errors:
+        import json, re
+        files = json.loads(manifest_path.read_text(encoding="utf-8")).get("files", {})
+        stale = []
+        for _, row in data_lines:
+            rec = dict(zip(EXPECTED_HEADER, row))
+            d = int(rec["day"])
+            word = re.sub(r"\s*\([^)]*\)", "", rec["swedish"]).strip()
+            if files.get(f"{d:03d}-mot.mp3") != word:
+                stale.append(f"{d:03d}-mot")
+            if files.get(f"{d:03d}-exemple.mp3") != rec["example_sv"].strip():
+                stale.append(f"{d:03d}-exemple")
+        if stale:
+            warnings.append(f"{len(stale)} fichier(s) audio absent(s) ou obsolète(s) ({', '.join(stale[:8])}"
+                            f"{' ...' if len(stale) > 8 else ''}) : relancez scripts/generate_audio.py")
+
     for w in warnings:
         print(f"attention : {w}")
     if errors:

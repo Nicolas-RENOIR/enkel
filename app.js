@@ -18,6 +18,8 @@
   var TOTAL_DAYS = 365;
   var DAY_MS = 86400000;
   var CSV_URL = 'data/words.csv';
+  var AUDIO_DIR = 'audio/';
+  var AUDIO_MANIFEST_URL = AUDIO_DIR + 'manifest.json';
 
   /* ------------------------------------------------------------------ */
   /* Parseur CSV (RFC 4180) : guillemets, "" échappés, virgules et        */
@@ -259,50 +261,174 @@
   /* ---------- Synthèse vocale ---------- */
   var svVoice = null;
   var synth = global.speechSynthesis;
+  var voicesSeen = 0;        // nombre de voix (toutes langues) vues jusqu'ici
+  var voiceSearchDone = false;
+
+  function isSwedish(v) { return /^sv([-_]|$)/i.test(v.lang || ''); }
 
   function pickSwedishVoice() {
-    if (!synth || typeof synth.getVoices !== 'function') return;
-    var voices = synth.getVoices() || [];
-    var sv = voices.filter(function (v) { return /^sv([-_]|$)/i.test(v.lang || ''); });
+    if (!synth || typeof synth.getVoices !== 'function') { updateVoiceUI(); return; }
+    var voices = [];
+    try { voices = synth.getVoices() || []; } catch (e) { voices = []; }
+    voicesSeen = Math.max(voicesSeen, voices.length);
+    var sv = voices.filter(isSwedish);
     svVoice = sv.filter(function (v) { return /^sv[-_]SE$/i.test(v.lang) && v.localService; })[0] ||
               sv.filter(function (v) { return /^sv[-_]SE$/i.test(v.lang); })[0] ||
               sv[0] || null;
-    // Pas de voix suédoise : les boutons restent masqués, la transcription écrite suffit.
-    document.documentElement.classList.toggle('has-voice', !!svVoice);
+    updateVoiceUI();
+  }
+
+  /* Boutons 🔊 visibles seulement si une voix suédoise existe.
+   * Sinon, une fois la recherche terminée, une petite note explique pourquoi. */
+  function updateVoiceUI() {
+    // « has-voice » = les boutons 🔊 peuvent servir : fichiers audio du site ou voix suédoise de l'appareil.
+    var canSpeak = !!audioManifest || !!svVoice;
+    document.documentElement.classList.toggle('has-voice', canSpeak);
+    var note = document.getElementById('voice-note');
+    if (note) note.hidden = canSpeak || !(voiceSearchDone || voicesSeen > 0 || !synth);
+  }
+
+  /* ---------- Fichiers audio pré-enregistrés (audio/, générés par scripts/generate_audio.py) ---------- */
+  var audioManifest = null; // { voice, files: { "001-mot.mp3": "hej", ... } }
+  var audioEl = null;
+
+  function pad3(n) { return ('00' + n).slice(-3); }
+
+  /** URL du fichier audio, seulement s'il correspond encore au texte du CSV. */
+  function audioUrl(day, kind, text) {
+    if (!audioManifest || !audioManifest.files) return null;
+    var name = pad3(day) + '-' + kind + '.mp3';
+    return audioManifest.files[name] === text ? AUDIO_DIR + name : null;
+  }
+
+  /** Joue le fichier audio du site s'il existe, sinon la synthèse vocale de l'appareil. */
+  function play(day, kind, rawText, rate) {
+    var text = kind === 'mot' ? speakableText(rawText) : String(rawText).trim();
+    var url = audioUrl(day, kind, text);
+    if (!url) { speak(text, rate); return; }
+    if (synth && (synth.speaking || synth.pending)) synth.cancel();
+    if (!audioEl) audioEl = new Audio();
+    audioEl.pause();
+    audioEl.src = url;
+    var p = audioEl.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(function (err) {
+        if (err && err.name === 'AbortError') return; // un autre clic a pris le relais
+        speak(text, rate); // fichier absent ou illisible : repli sur la synthèse
+      });
+    }
+  }
+
+  function makeUtterance(text, rate) {
+    var u = new SpeechSynthesisUtterance(speakableText(text));
+    u.lang = 'sv-SE';
+    u.rate = rate || 0.9;
+    u.voice = svVoice;
+    // Pas de nouvel essai « langue seule » en cas d'erreur : sans voix suédoise utilisable,
+    // le téléphone lit alors avec sa voix par défaut (souvent anglaise), ce qui apprend une
+    // mauvaise prononciation. Les fichiers audio du site (audio/) évitent ce problème.
+    return u;
   }
 
   function speak(text, rate) {
-    if (!svVoice || !text) return;
-    synth.cancel();
-    var u = new SpeechSynthesisUtterance(speakableText(text));
-    u.voice = svVoice;
-    u.lang = 'sv-SE';
-    u.rate = rate || 0.9;
-    synth.speak(u);
+    if (!synth || !text || !svVoice) return; // jamais de lecture avec une voix non suédoise
+    var u = makeUtterance(text, rate);
+    if (synth.speaking || synth.pending) {
+      // cancel() suivi immédiatement de speak() fait taire certains navigateurs Android :
+      // on n'annule que si quelque chose est en cours, puis on laisse un court délai.
+      synth.cancel();
+      setTimeout(function () { synth.speak(u); }, 80);
+    } else {
+      synth.speak(u);
+    }
+    if (synth.paused && typeof synth.resume === 'function') synth.resume();
   }
 
   if (synth) {
     pickSwedishVoice();
     if (typeof synth.addEventListener === 'function') synth.addEventListener('voiceschanged', pickSwedishVoice);
     else synth.onvoiceschanged = pickSwedishVoice;
-    // Certains navigateurs chargent les voix tardivement sans émettre l'événement.
-    setTimeout(pickSwedishVoice, 500);
-    setTimeout(pickSwedishVoice, 2000);
+    // Sur mobile, les voix arrivent parfois tard et sans événement : on réessaie plusieurs fois…
+    [250, 600, 1200, 2500, 5000].forEach(function (ms) { setTimeout(pickSwedishVoice, ms); });
+    setTimeout(function () { voiceSearchDone = true; pickSwedishVoice(); }, 8000);
+    // …et au premier contact, certains navigateurs ne listant les voix qu'après une action de l'utilisateur.
+    var onFirstGesture = function () {
+      pickSwedishVoice();
+      document.removeEventListener('pointerdown', onFirstGesture, true);
+      document.removeEventListener('touchstart', onFirstGesture, true);
+    };
+    document.addEventListener('pointerdown', onFirstGesture, true);
+    document.addEventListener('touchstart', onFirstGesture, true);
+  } else {
+    updateVoiceUI();
   }
 
-  function makeSpeakButton(text, label, rate) {
+  /* ---------- Diagnostic audio : ajouter ?voix à l'adresse ---------- */
+  (function setupVoiceDiagnostic() {
+    var params = new URLSearchParams(global.location.search);
+    if (!params.has('voix')) return;
+    var panel = document.createElement('section');
+    panel.className = 'card diag';
+    var title = document.createElement('h2');
+    title.textContent = 'Diagnostic audio';
+    var info = document.createElement('pre');
+    var log = document.createElement('pre');
+    var btnVoice = document.createElement('button');
+    btnVoice.type = 'button';
+    btnVoice.textContent = 'Tester avec la voix suédoise';
+    var btnLang = document.createElement('button');
+    btnLang.type = 'button';
+    btnLang.textContent = 'Tester avec la langue seule (sv-SE)';
+
+    function line(msg) { log.textContent += msg + '\n'; }
+    function refresh() {
+      var lines = ['Navigateur : ' + navigator.userAgent,
+        'Fichiers audio du site : ' + (audioManifest ? 'oui, voix ' + audioManifest.voice + ' (' + Object.keys(audioManifest.files || {}).length + ' fichiers)' : 'non'),
+        'speechSynthesis : ' + (synth ? 'oui' : 'NON')];
+      if (synth) {
+        var voices = synth.getVoices() || [];
+        lines.push('Voix disponibles : ' + voices.length);
+        lines.push('Voix suédoises : ' + (voices.filter(isSwedish).map(function (v) { return v.name + ' [' + v.lang + ']'; }).join(', ') || '(aucune)'));
+        lines.push('Voix choisie : ' + (svVoice ? svVoice.name + ' [' + svVoice.lang + ']' : '(aucune)'));
+        lines.push('Langues : ' + voices.map(function (v) { return v.lang; }).filter(function (l, i, a) { return a.indexOf(l) === i; }).join(' '));
+      }
+      info.textContent = lines.join('\n');
+    }
+    function test(withVoice) {
+      if (!synth) { line('Pas de speechSynthesis dans ce navigateur.'); return; }
+      pickSwedishVoice(); refresh();
+      var u = new SpeechSynthesisUtterance('Hej! Hur mår du?');
+      u.lang = 'sv-SE';
+      if (withVoice && svVoice) u.voice = svVoice;
+      u.onstart = function () { line('▶ début de lecture'); };
+      u.onend = function () { line('■ fin de lecture'); };
+      u.onerror = function (e) { line('✖ erreur : ' + (e && e.error)); };
+      line('→ speak() ' + (withVoice ? 'avec voix ' + (svVoice ? svVoice.name : '(aucune)') : 'langue seule'));
+      synth.speak(u);
+    }
+    btnVoice.addEventListener('click', function () { test(true); });
+    btnLang.addEventListener('click', function () { test(false); });
+    panel.appendChild(title); panel.appendChild(info);
+    panel.appendChild(btnVoice); panel.appendChild(btnLang); panel.appendChild(log);
+    document.querySelector('main').appendChild(panel);
+    refresh();
+    if (synth && typeof synth.addEventListener === 'function') synth.addEventListener('voiceschanged', refresh);
+    setTimeout(refresh, 1500);
+  })();
+
+  function makeSpeakButton(day, kind, text, label, rate) {
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'speak speak-small';
     b.textContent = '🔊';
     b.setAttribute('aria-label', label);
     b.title = label;
-    b.addEventListener('click', function (e) { e.preventDefault(); speak(text, rate); });
+    b.addEventListener('click', function (e) { e.preventDefault(); play(day, kind, text, rate); });
     return b;
   }
 
-  els.speakWord.addEventListener('click', function () { speak(els.word.dataset.speak, 0.8); });
-  els.speakExample.addEventListener('click', function () { speak(els.exSv.textContent, 0.9); });
+  els.speakWord.addEventListener('click', function () { play(+els.word.dataset.day, 'mot', els.word.dataset.speak, 0.8); });
+  els.speakExample.addEventListener('click', function () { play(+els.word.dataset.day, 'exemple', els.exSv.textContent, 0.9); });
 
   /* ---------- Rendu ---------- */
   var words = [];
@@ -320,6 +446,7 @@
     els.todayDate.textContent = formatFrDate(view.parts);
     els.word.textContent = w.swedish;
     els.word.dataset.speak = w.swedish;
+    els.word.dataset.day = w.day;
     els.translation.textContent = w.french;
     els.pron.textContent = w.pronunciation;
     els.exSv.textContent = w.example_sv;
@@ -365,12 +492,12 @@
       var pr = document.createElement('p');
       pr.className = 'h-pron';
       pr.appendChild(document.createTextNode(w.pronunciation + ' · ' + w.type + ' '));
-      pr.appendChild(makeSpeakButton(w.swedish, 'Écouter « ' + w.swedish + ' »', 0.8));
+      pr.appendChild(makeSpeakButton(w.day, 'mot', w.swedish, 'Écouter « ' + w.swedish + ' »', 0.8));
       var ex = document.createElement('p');
       ex.className = 'h-ex';
       ex.lang = 'sv';
       ex.textContent = w.example_sv + ' ';
-      ex.appendChild(makeSpeakButton(w.example_sv, 'Écouter la phrase', 0.9));
+      ex.appendChild(makeSpeakButton(w.day, 'exemple', w.example_sv, 'Écouter la phrase', 0.9));
       var exfr = document.createElement('p');
       exfr.className = 'h-exfr';
       exfr.textContent = w.example_fr;
@@ -432,11 +559,18 @@
   });
 
   /* ---------- Démarrage ---------- */
+  // Le manifeste audio est facultatif : sans lui, on utilise la synthèse vocale de l'appareil.
+  var manifestReady = fetch(AUDIO_MANIFEST_URL, { cache: 'no-cache' })
+    .then(function (res) { return res.ok ? res.json() : null; })
+    .then(function (m) { audioManifest = m && m.files ? m : null; updateVoiceUI(); })
+    .catch(function () { audioManifest = null; });
+
   fetch(CSV_URL, { cache: 'no-cache' })
     .then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.text();
     })
+    .then(function (text) { return manifestReady.then(function () { return text; }); })
     .then(function (text) {
       words = csvToWords(text);
       if (!words.length) throw new Error('fichier vide');

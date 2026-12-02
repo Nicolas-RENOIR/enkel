@@ -1,0 +1,6 @@
+.venv-audio/
+voices/
+*.onnx
+*.onnx.json
+__pycache__/
+.DS_Store
