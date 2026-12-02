@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ett ord om dagen — un mot suédois par jour</title>
+  <meta name="description" content="Chaque jour à minuit (heure de Stockholm), un nouveau mot suédois : traduction, prononciation et phrase d'exemple.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f6f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1724" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23005b99'/%3E%3Crect x='9' width='5' height='32' fill='%23fecc02'/%3E%3Crect y='13.5' width='32' height='5' fill='%23fecc02'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="test-banner" class="test-banner" hidden>
+    <span id="test-banner-text"></span>
+    <a id="test-banner-reset" href="./">Revenir à aujourd'hui</a>
+  </div>
+
+  <header class="site-header">
+    <p class="brand"><span class="flag" aria-hidden="true"></span><span lang="sv">Ett ord om dagen</span></p>
+    <p class="tagline">Un mot suédois par jour</p>
+  </header>
+
+  <main class="main">
+    <!-- Chargement / erreur -->
+    <section id="status" class="card status" aria-live="polite">
+      <p id="status-text">Chargement…</p>
+    </section>
+
+    <!-- Avant le lancement -->
+    <section id="before" class="card intro" hidden>
+      <p class="eyebrow">Bientôt</p>
+      <h1 class="intro-title">Le premier mot arrive bientôt</h1>
+      <p class="intro-text">Rendez-vous le <strong id="launch-date"></strong> à minuit, heure de Stockholm. Ensuite, un nouveau mot chaque jour pendant un an.</p>
+    </section>
+
+    <!-- Mot du jour -->
+    <article id="word-card" class="card word-card" hidden>
+      <div class="card-top">
+        <span id="word-type" class="chip"></span>
+        <span id="day-indicator" class="day-indicator"></span>
+      </div>
+      <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+      <p id="today-date" class="today-date"></p>
+
+      <h1 id="word" class="word" lang="sv"></h1>
+      <p id="translation" class="translation"></p>
+
+      <div class="pron">
+        <span class="pron-label">Prononciation</span>
+        <span id="pronunciation" class="pron-text"></span>
+        <button id="speak-word" class="speak" type="button" aria-label="Écouter le mot" title="Écouter le mot">🔊</button>
+      </div>
+
+      <div class="example">
+        <div class="example-sv-row">
+          <p id="example-sv" class="example-sv" lang="sv"></p>
+          <button id="speak-example" class="speak" type="button" aria-label="Écouter la phrase" title="Écouter la phrase">🔊</button>
+        </div>
+        <p id="example-fr" class="example-fr"></p>
+      </div>
+    </article>
+
+    <!-- Fin de l'aventure -->
+    <section id="after" class="card intro" hidden>
+      <p class="eyebrow" lang="sv">Tack och hej!</p>
+      <h1 class="intro-title">Les 365 mots ont été publiés</h1>
+      <p class="intro-text">Bravo d'être allé jusqu'au bout. Retrouvez ci-dessous le récapitulatif complet pour réviser.</p>
+    </section>
+
+    <!-- Compte à rebours -->
+    <section id="countdown" class="countdown" hidden aria-live="off">
+      <p id="countdown-label" class="countdown-label">Prochain mot dans</p>
+      <p id="countdown-time" class="countdown-time">--:--:--</p>
+    </section>
+
+    <!-- Mots précédents / récapitulatif -->
+    <section id="history" class="history" hidden>
+      <details id="history-details">
+        <summary><span id="history-title">Mots précédents</span> <span id="history-count" class="count"></span></summary>
+        <p class="history-hint">Touchez un mot pour revoir sa prononciation et son exemple.</p>
+        <ol id="history-list" class="history-list"></ol>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Prononciation approximative pour francophones&nbsp;: <strong>MAJUSCULES</strong> = syllabe accentuée, <em>ch</em> = son chuinté, <em>y</em> = « y » de <em>yeux</em>, <em>eu</em> = ö, <em>ô</em> = å, <em>è</em> = ä.</p>
+    <p>Un nouveau mot à 00:00, heure de Stockholm. Mots choisis d'après la liste de fréquence <a href="https://spraakbanken.gu.se/en/resources/kelly" rel="noopener">Kelly</a> (Språkbanken).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

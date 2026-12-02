@@ -1,0 +1,366 @@
+day,swedish,french,pronunciation,type,example_sv,example_fr
+1,hej,"salut, bonjour",HÈY,interjection,"Hej, hur mår du i dag?","Salut, comment vas-tu aujourd'hui ?"
+2,tack,merci,TAK,interjection,Tack så mycket för hjälpen!,Merci beaucoup pour l'aide !
+3,ja,oui,YÂ,interjection,"Ja, jag vill gärna ha kaffe.","Oui, je veux bien du café."
+4,nej,non,NÈY,interjection,"Nej, jag har inte tid i dag.","Non, je n'ai pas le temps aujourd'hui."
+5,jag,"je, moi",YÂ,pronom,"Jag kommer från Frankrike, men bor i Sverige.","Je viens de France, mais j'habite en Suède."
+6,du,"tu, toi",DU,pronom,Du pratar väldigt bra svenska!,Tu parles très bien suédois !
+7,att vara,être,at VÂ-ra,verbe,Jag är glad att vara här.,Je suis content d'être ici.
+8,och,et,OK,conjonction,Jag dricker kaffe och läser tidningen.,Je bois du café et je lis le journal.
+9,att ha,avoir,at HÂ,verbe,Vi har en liten hund hemma.,Nous avons un petit chien à la maison.
+10,i,"dans, en",I,préposition,Min telefon ligger i väskan.,Mon téléphone est dans le sac.
+11,han,"il, lui",HANN,pronom,Han heter Erik och är lärare.,Il s'appelle Erik et il est professeur.
+12,hon,elle,HOUNN,pronom,Hon bor i en liten stad.,Elle habite dans une petite ville.
+13,vi,"nous, on",VI,pronom,Vi ses i morgon på jobbet.,On se voit demain au travail.
+14,det,"ce, il, cela",DÉ,pronom,Det är kallt ute i dag.,Il fait froid dehors aujourd'hui.
+15,inte,ne... pas,IN-tè,adverbe,Jag förstår inte vad du säger.,Je ne comprends pas ce que tu dis.
+16,ett,"un, une (le chiffre 1)",ÈTT,numéral,"Jag vill ha ett glas vatten, tack.","Je voudrais un verre d'eau, s'il te plaît."
+17,två,deux,TVÔ,numéral,Vi har två barn och en katt.,Nous avons deux enfants et un chat.
+18,tre,trois,TRÉ,numéral,Bussen kommer om tre minuter.,Le bus arrive dans trois minutes.
+19,på,"sur, à",PÔ,préposition,Boken ligger på bordet i köket.,Le livre est sur la table de la cuisine.
+20,med,avec,MÉ,préposition,Jag går på bio med min syster.,Je vais au cinéma avec ma sœur.
+21,att komma,venir,at KOM-ma,verbe,Kan du komma hit en stund?,Peux-tu venir ici un moment ?
+22,att gå,"aller (à pied), marcher",at GÔ,verbe,Jag går till jobbet varje dag.,Je vais au travail à pied tous les jours.
+23,att se,voir,at SÉ,verbe,Jag ser havet från mitt fönster.,Je vois la mer depuis ma fenêtre.
+24,en jul,un Noël,èn YUL,nom,Vi firar jul hos mina föräldrar.,Nous fêtons Noël chez mes parents.
+25,bra,"bien, bon",BRÂ,adjectif,Maten var väldigt bra i går.,Le repas était très bon hier.
+26,stor,grand,STOUR,adjectif,De bor i ett stort hus.,Ils habitent dans une grande maison.
+27,liten,petit,LI-tèn,adjectif,Vi har en liten lägenhet i stan.,Nous avons un petit appartement en ville.
+28,fyra,quatre,FU-ra,numéral,Vi är fyra personer i familjen.,Nous sommes quatre dans la famille.
+29,fem,cinq,FÈMM,numéral,Butiken stänger klockan fem i dag.,Le magasin ferme à cinq heures aujourd'hui.
+30,en dag,"un jour, une journée",èn DÂG,nom,Det är en vacker dag i dag.,C'est une belle journée aujourd'hui.
+31,ett år,"un an, une année",èt ÔR,nom,Jag har bott här i ett år.,J'habite ici depuis un an.
+32,nu,maintenant,NU,adverbe,Jag måste gå hem nu.,Je dois rentrer à la maison maintenant.
+33,här,ici,HÈR,adverbe,Här är min nya adress.,Voici ma nouvelle adresse.
+34,där,"là, là-bas",DÈR,adverbe,Där borta ligger den gamla stationen.,Là-bas se trouve la vieille gare.
+35,att göra,faire,at YEU-ra,verbe,Vad ska vi göra i helgen?,Qu'est-ce qu'on fait ce week-end ?
+36,att säga,dire,at SÈ-ya,verbe,Vad sa du? Jag hörde inte.,Qu'as-tu dit ? Je n'ai pas entendu.
+37,att kunna,"pouvoir, savoir (faire)",at KEUN-na,verbe,Kan du hjälpa mig med väskan?,Peux-tu m'aider avec la valise ?
+38,att vilja,vouloir,at VIL-ya,verbe,Jag vill lära mig svenska.,Je veux apprendre le suédois.
+39,ni,vous,NI,pronom,Vill ni ha något att dricka?,Voulez-vous quelque chose à boire ?
+40,de,"ils, elles",DOMM,pronom,De bor i ett hus nära havet.,Ils habitent dans une maison près de la mer.
+41,sex,six,SÈKS,numéral,Jag vaknar klockan sex varje morgon.,Je me réveille à six heures chaque matin.
+42,sju,sept,CHU,numéral,En vecka har sju dagar.,Une semaine a sept jours.
+43,som,"qui, que (relatif)",SOMM,pronom,Mannen som bor där är snäll.,L'homme qui habite là est gentil.
+44,men,mais,MÈNN,conjonction,"Jag är trött, men glad.","Je suis fatigué, mais content."
+45,eller,ou,ÈL-lèr,conjonction,Vill du ha te eller kaffe?,Tu veux du thé ou du café ?
+46,till,"à, vers, pour",TILL,préposition,Vi åker till Göteborg på fredag.,Nous allons à Göteborg vendredi.
+47,från,"de (provenance), depuis",FRÔNN,préposition,Hon kommer från en liten by.,Elle vient d'un petit village.
+48,för,pour,FEUR,préposition,Tack för en trevlig kväll!,Merci pour cette agréable soirée !
+49,av,"de, par, en (matière)",ÂV,préposition,Bordet är gjort av trä.,La table est faite en bois.
+50,om,si,OMM,conjonction,Om det regnar stannar vi hemma.,"S'il pleut, nous restons à la maison."
+51,åtta,huit,OT-ta,numéral,Lektionen börjar klockan åtta i morgon.,Le cours commence à huit heures demain.
+52,mycket,"beaucoup, très",MUK-kè,adverbe,Jag tycker mycket om att läsa.,J'aime beaucoup lire.
+53,lite,un peu,LI-tè,adverbe,"Kan du prata lite långsammare, tack?","Peux-tu parler un peu plus lentement, s'il te plaît ?"
+54,att få,"recevoir, avoir le droit de",at FÔ,verbe,Jag fick en present av mamma.,J'ai reçu un cadeau de maman.
+55,att bli,devenir,at BLI,verbe,Det blir kallt i kväll.,Il va faire froid ce soir.
+56,att ta,prendre,at TÂ,verbe,Jag tar bussen till skolan.,Je prends le bus pour aller à l'école.
+57,att ge,donner,at YÉ,verbe,"Kan du ge mig saltet, tack?","Peux-tu me passer le sel, s'il te plaît ?"
+58,nio,neuf,NI-ou,numéral,Affären öppnar klockan nio på morgonen.,Le magasin ouvre à neuf heures du matin.
+59,tio,dix,TI-ou,numéral,Det tar tio minuter att gå dit.,Il faut dix minutes pour y aller à pied.
+60,ett barn,un enfant,èt BÂRN,nom,Barnen leker i parken varje dag.,Les enfants jouent au parc tous les jours.
+61,en människa,"un être humain, une personne",èn MÈN-ni-cha,nom,Hon är en mycket snäll människa.,C'est une personne très gentille.
+62,en man,un homme,èn MANN,nom,En man står och väntar vid dörren.,Un homme attend à la porte.
+63,en kvinna,une femme,èn KVIN-na,nom,Kvinnan i butiken var trevlig.,La femme du magasin était sympathique.
+64,ett land,un pays,èt LANND,nom,Sverige är ett stort land.,La Suède est un grand pays.
+65,en tid,"un temps, une heure (rendez-vous)",èn TID,nom,Jag har inte tid just nu.,Je n'ai pas le temps en ce moment.
+66,ny,"nouveau, neuf",NU,adjectif,Jag har köpt en ny cykel.,J'ai acheté un nouveau vélo.
+67,gammal,"vieux, âgé",GAM-mal,adjectif,Huset är över hundra år gammalt.,La maison a plus de cent ans.
+68,god,bon (au goût),GOUD,adjectif,Den här kakan är väldigt god!,Ce gâteau est très bon !
+69,att veta,savoir,at VÉ-ta,verbe,Jag vet inte var han bor.,Je ne sais pas où il habite.
+70,att tro,"croire, penser",at TROU,verbe,Jag tror att det blir regn.,Je crois qu'il va pleuvoir.
+71,att tycka,"trouver, penser (avis)",at TUK-ka,verbe,Vad tycker du om filmen?,Qu'est-ce que tu penses du film ?
+72,att läsa,lire,at LÈ-sa,verbe,Jag läser en bok varje kväll.,Je lis un livre chaque soir.
+73,att skriva,écrire,at SKRI-va,verbe,Hon skriver ett brev till sin mormor.,Elle écrit une lettre à sa grand-mère.
+74,att äta,manger,at È-ta,verbe,Vi äter middag klockan sju.,Nous dînons à sept heures.
+75,att dricka,boire,at DRIK-ka,verbe,Jag dricker kaffe varje morgon.,Je bois du café chaque matin.
+76,att sova,dormir,at SOU-va,verbe,Barnet sover i sitt rum.,L'enfant dort dans sa chambre.
+77,ett hus,une maison,èt HUS,nom,Vårt hus har en röd dörr.,Notre maison a une porte rouge.
+78,en bil,une voiture,èn BIL,nom,Vi har ingen bil i stan.,Nous n'avons pas de voiture en ville.
+79,en bok,un livre,èn BOUK,nom,Den här boken är mycket spännande.,Ce livre est très captivant.
+80,ett namn,un nom,èt NAMN,nom,Kan du skriva ditt namn här?,Peux-tu écrire ton nom ici ?
+81,att heta,s'appeler,at HÉ-ta,verbe,Jag heter Lisa. Vad heter du?,Je m'appelle Lisa. Comment t'appelles-tu ?
+82,vad,"que, quoi",VÂ,pronom,Vad gör du i kväll?,Que fais-tu ce soir ?
+83,hur,comment,HUR,adverbe,Hur mår din mamma nu?,Comment va ta maman maintenant ?
+84,när,quand,NÈR,adverbe,När börjar filmen i kväll?,Quand commence le film ce soir ?
+85,varför,pourquoi,VAR-feur,adverbe,Varför är du så trött i dag?,Pourquoi es-tu si fatigué aujourd'hui ?
+86,vem,qui,VÈMM,pronom,Vem är kvinnan på bilden?,Qui est la femme sur la photo ?
+87,var,où,VÂR,adverbe,"Ursäkta, var ligger närmaste busshållplats?","Excusez-moi, où est l'arrêt de bus le plus proche ?"
+88,min,"mon, ma",MINE,pronom,Det här är min bror Johan.,Voici mon frère Johan.
+89,din,"ton, ta",DINE,pronom,Är det här din jacka?,Est-ce que c'est ta veste ?
+90,mig,"me, moi",MÈY,pronom,Kan du ringa mig i kväll?,Peux-tu m'appeler ce soir ?
+91,dig,"te, toi",DÈY,pronom,Jag har saknat dig så mycket!,Tu m'as tellement manqué !
+92,en vän,un ami,èn VÈNN,nom,Min bästa vän bor i Malmö.,Mon meilleur ami habite à Malmö.
+93,en familj,une famille,èn fa-MILY,nom,Min familj är ganska stor.,Ma famille est assez grande.
+94,en mamma,une maman,èn MAM-ma,nom,Mamma lagar mat i köket.,Maman prépare à manger dans la cuisine.
+95,en pappa,un papa,èn PAP-pa,nom,Min pappa jobbar på ett sjukhus.,Mon papa travaille dans un hôpital.
+96,en bror,un frère,èn BROUR,nom,Min bror är två år äldre än jag.,Mon frère a deux ans de plus que moi.
+97,en syster,une sœur,èn SUS-tèr,nom,Min syster studerar i Uppsala.,Ma sœur fait ses études à Uppsala.
+98,en son,un fils,èn SOUN,nom,Deras son är fem år gammal.,Leur fils a cinq ans.
+99,en dotter,une fille (enfant),èn DOT-tèr,nom,Vår dotter går i skolan nu.,Notre fille va à l'école maintenant.
+100,alltid,toujours,ALL-tid,adverbe,Han kommer alltid för sent.,Il arrive toujours en retard.
+101,aldrig,jamais,AL-drig,adverbe,Jag har aldrig varit i Norge.,Je ne suis jamais allé en Norvège.
+102,ofta,souvent,OF-ta,adverbe,Vi äter ofta fisk på fredagar.,Nous mangeons souvent du poisson le vendredi.
+103,också,aussi,OK-sô,adverbe,Jag vill också följa med!,"Moi aussi, je veux venir !"
+104,bara,"seulement, juste",BÂ-ra,adverbe,Jag vill bara ha lite vatten.,Je veux juste un peu d'eau.
+105,kanske,peut-être,KANN-chè,adverbe,Vi kanske ses i morgon.,On se verra peut-être demain.
+106,måste,devoir (il faut),MOS-tè,verbe,"Jag måste gå nu, hej då!","Je dois y aller, au revoir !"
+107,ska (skola),"aller (futur), devoir",SKA,verbe,Vi ska äta ute i kväll.,Nous allons manger au restaurant ce soir.
+108,att behöva,avoir besoin de,at bè-HEU-va,verbe,Jag behöver hjälp med läxan.,J'ai besoin d'aide pour les devoirs.
+109,att börja,commencer,at BEUR-ya,verbe,Skolan börjar igen i augusti.,L'école reprend en août.
+110,att sluta,"arrêter, finir",at SLU-ta,verbe,Jag slutar jobba klockan fem.,Je finis le travail à cinq heures.
+111,att förstå,comprendre,at feur-STÔ,verbe,Förstår du vad jag menar?,Tu comprends ce que je veux dire ?
+112,att tala,parler,at TÂ-la,verbe,Talar du svenska eller engelska?,Parles-tu suédois ou anglais ?
+113,att höra,entendre,at HEU-ra,verbe,Jag hör fåglarna sjunga ute.,J'entends les oiseaux chanter dehors.
+114,att lyssna,écouter,at LUSS-na,verbe,Hon lyssnar på musik hela dagen.,Elle écoute de la musique toute la journée.
+115,att titta,regarder,at TIT-ta,verbe,Vi tittar på tv i kväll.,Nous regardons la télé ce soir.
+116,att prata,"parler, bavarder",at PRÂ-ta,verbe,Vi pratade länge i telefon.,Nous avons parlé longtemps au téléphone.
+117,en vecka,une semaine,èn VÈK-ka,nom,Vi ses igen nästa vecka!,On se revoit la semaine prochaine !
+118,en månad,un mois,èn MÔ-nad,nom,Jag har bott här en månad.,J'habite ici depuis un mois.
+119,en timme,une heure (durée),èn TIM-mè,nom,Filmen är två timmar lång.,Le film dure deux heures.
+120,en minut,une minute,èn mi-NUT,nom,"Vänta en minut, jag kommer!","Attends une minute, j'arrive !"
+121,i dag,aujourd'hui,i DÂG,adverbe,Vad ska du göra i dag?,Qu'est-ce que tu vas faire aujourd'hui ?
+122,i går,hier,i GÔR,adverbe,I går var det min födelsedag.,"Hier, c'était mon anniversaire."
+123,i morgon,demain,i MOR-ronn,adverbe,I morgon åker vi till landet.,"Demain, nous allons à la campagne."
+124,en morgon,un matin,èn MOR-ronn,nom,Jag springer varje morgon i parken.,Je cours chaque matin dans le parc.
+125,en kväll,"un soir, une soirée",èn KVÈLL,nom,Vi ses på lördag kväll.,On se voit samedi soir.
+126,en natt,une nuit,èn NATT,nom,God natt och sov gott!,Bonne nuit et dors bien !
+127,en måndag,un lundi,èn MONN-da,nom,På måndag börjar jag mitt nya jobb.,"Lundi, je commence mon nouveau travail."
+128,en tisdag,un mardi,èn TIS-da,nom,Vi har svenskalektion varje tisdag.,Nous avons cours de suédois chaque mardi.
+129,en onsdag,un mercredi,èn OUNS-da,nom,På onsdag ska jag till tandläkaren.,"Mercredi, je vais chez le dentiste."
+130,en torsdag,un jeudi,èn TOUCH-da,nom,På torsdagar äter många svenskar ärtsoppa.,"Le jeudi, beaucoup de Suédois mangent de la soupe aux pois."
+131,en fredag,un vendredi,èn FRÉ-da,nom,Äntligen fredag! Nu börjar helgen.,Enfin vendredi ! Le week-end commence.
+132,en lördag,un samedi,èn LEUR-da,nom,På lördag städar vi hela huset.,"Samedi, nous faisons le ménage dans toute la maison."
+133,en söndag,un dimanche,èn SEUNN-da,nom,På söndag tar vi en lång promenad.,"Dimanche, nous faisons une longue promenade."
+134,mat (en),"nourriture, repas",MÂT,nom,"Maten är klar, kom och ät!","Le repas est prêt, venez manger !"
+135,vatten (ett),eau,VAT-tèn,nom,Kan jag få ett glas vatten?,Je peux avoir un verre d'eau ?
+136,kaffe (ett),café,KAF-fè,nom,Vill du ha en kopp kaffe?,Veux-tu une tasse de café ?
+137,att köpa,acheter,at CHEU-pa,verbe,Jag ska köpa bröd och mjölk.,Je vais acheter du pain et du lait.
+138,att betala,payer,at bè-TÂ-la,verbe,Kan jag betala med kort?,Je peux payer par carte ?
+139,att kosta,coûter,at KOS-ta,verbe,Hur mycket kostar den här tröjan?,Combien coûte ce pull ?
+140,en krona,une couronne (monnaie),èn KROU-na,nom,En kopp kaffe kostar trettio kronor.,Une tasse de café coûte trente couronnes.
+141,hundra,cent,HEUNN-dra,numéral,Biljetten kostar hundra kronor.,Le billet coûte cent couronnes.
+142,tusen,mille,TU-sèn,numéral,Tusen tack för den fina presenten!,Mille mercis pour le beau cadeau !
+143,pengar (pl.),argent,PÈNG-ar,nom,Jag har inga pengar kvar.,Je n'ai plus d'argent.
+144,att arbeta,travailler,at AR-bé-ta,verbe,Hon arbetar som sjuksköterska i Uppsala.,Elle travaille comme infirmière à Uppsala.
+145,ett jobb,"un travail, un boulot",èt YOBB,nom,Jag har fått ett nytt jobb!,J'ai trouvé un nouveau travail !
+146,en skola,une école,èn SKOU-la,nom,Skolan ligger nära vårt hus.,L'école est près de notre maison.
+147,att lära sig,apprendre,at LÈ-ra sèy,verbe,Jag vill lära mig att simma.,Je veux apprendre à nager.
+148,ett språk,une langue,èt SPRÔK,nom,Svenska är ett vackert språk.,Le suédois est une belle langue.
+149,svensk,suédois,SVÈNSK,adjectif,"Jag gillar svensk mat, särskilt köttbullar.","J'aime la cuisine suédoise, surtout les boulettes de viande."
+150,ett ord,un mot,èt OURD,nom,Vad betyder det här ordet?,Que veut dire ce mot ?
+151,en fråga,une question,èn FRÔ-ga,nom,Får jag ställa en fråga?,Je peux poser une question ?
+152,ett svar,une réponse,èt SVÂR,nom,Tack för ditt snabba svar!,Merci pour ta réponse rapide !
+153,att fråga,demander,at FRÔ-ga,verbe,Jag frågade läraren om hjälp.,J'ai demandé de l'aide au professeur.
+154,att svara,répondre,at SVÂ-ra,verbe,Hon svarar inte i telefon.,Elle ne répond pas au téléphone.
+155,att bo,habiter,at BOU,verbe,Jag bor i en lägenhet i centrum.,J'habite dans un appartement au centre-ville.
+156,en lägenhet,un appartement,èn LÈ-gèn-hét,nom,Vår lägenhet har en stor balkong.,Notre appartement a un grand balcon.
+157,en stad,une ville,èn STÂD,nom,Uppsala är en gammal stad.,Uppsala est une ville ancienne.
+158,ett rum,"une pièce, une chambre",èt REUMM,nom,Lägenheten har tre rum och kök.,L'appartement a trois pièces et une cuisine.
+159,ett bord,une table,èt BOURD,nom,"Kan du duka bordet, tack?","Peux-tu mettre la table, s'il te plaît ?"
+160,en dörr,une porte,èn DEURR,nom,"Kan du stänga dörren, tack?","Peux-tu fermer la porte, s'il te plaît ?"
+161,under,"sous, pendant",EUNN-dèr,préposition,Katten sover under bordet i köket.,Le chat dort sous la table de la cuisine.
+162,över,"au-dessus de, sur",EU-vèr,préposition,Det hänger en lampa över bordet.,Une lampe est suspendue au-dessus de la table.
+163,vid,"près de, au bord de",VID,préposition,Vi har ett sommarhus vid sjön.,Nous avons une maison d'été au bord du lac.
+164,efter,après,ÈF-tèr,préposition,Vi fikar efter lektionen i dag.,On prend un café après le cours aujourd'hui.
+165,före,avant,FEU-rè,préposition,Jag måste vara hemma före tio.,Je dois être à la maison avant dix heures.
+166,mellan,entre,MÈL-lan,préposition,Banken ligger mellan apoteket och kaféet.,La banque est entre la pharmacie et le café.
+167,hos,chez,HOUS,préposition,I kväll äter vi hos mormor.,"Ce soir, nous mangeons chez grand-mère."
+168,en väg,"un chemin, une route",èn VÈG,nom,Vägen till stranden är lång.,La route jusqu'à la plage est longue.
+169,en gata,une rue,èn GÂ-ta,nom,Vi bor på en lugn gata.,Nous habitons dans une rue calme.
+170,att åka,aller (en véhicule),at Ô-ka,verbe,Vi åker tåg till Oslo i sommar.,Nous allons à Oslo en train cet été.
+171,en buss,un bus,èn BEUSS,nom,Bussen är försenad i dag igen.,Le bus est encore en retard aujourd'hui.
+172,ett tåg,un train,èt TÔG,nom,Tåget till Stockholm går klockan åtta.,Le train pour Stockholm part à huit heures.
+173,en cykel,un vélo,èn SU-kèl,nom,Jag åker cykel till jobbet.,Je vais au travail à vélo.
+174,att köra,conduire,at CHEU-ra,verbe,Min pappa kör mig till skolan.,Mon père me conduit à l'école.
+175,att resa,voyager,at RÉ-sa,verbe,Jag älskar att resa med tåg.,J'adore voyager en train.
+176,att vänta,attendre,at VÈN-ta,verbe,Vi väntar på bussen i regnet.,Nous attendons le bus sous la pluie.
+177,att hjälpa,aider,at YÈL-pa,verbe,Kan du hjälpa mig lite?,Peux-tu m'aider un peu ?
+178,att älska,"aimer (d'amour), adorer",at ÈL-ska,verbe,Jag älskar att baka på helgen.,J'adore faire de la pâtisserie le week-end.
+179,att gilla,aimer bien,at YIL-la,verbe,Gillar du svensk musik och film?,Tu aimes la musique et le cinéma suédois ?
+180,glad,"content, joyeux",GLÂD,adjectif,Hon är glad i dag.,Elle est contente aujourd'hui.
+181,trött,fatigué,TREUTT,adjectif,Jag är så trött efter jobbet.,Je suis si fatigué après le travail.
+182,sjuk,malade,CHUK,adjectif,Jag är sjuk och stannar hemma.,Je suis malade et je reste à la maison.
+183,snäll,gentil,SNÈLL,adjectif,"Tack, du är så snäll!","Merci, tu es si gentil !"
+184,rolig,"drôle, amusant",ROU-lig,adjectif,Det var en väldigt rolig film.,C'était un film très drôle.
+185,trevlig,"agréable, sympathique",TRÉV-lig,adjectif,"Tack, och ha en trevlig helg!","Merci, et bon week-end !"
+186,vacker,"beau, belle",VAK-kèr,adjectif,Vilken vacker utsikt över sjön!,Quelle belle vue sur le lac !
+187,fin,"joli, beau",FINE,adjectif,Vilken fin tröja du har!,Quel joli pull tu as !
+188,dålig,mauvais,DÔ-lig,adjectif,Vädret är ganska dåligt i dag.,Le temps est assez mauvais aujourd'hui.
+189,svår,difficile,SVÔR,adjectif,Svenska är inte så svårt!,Le suédois n'est pas si difficile !
+190,lätt,"facile, léger",LÈTT,adjectif,Den här övningen är lätt.,Cet exercice est facile.
+191,lång,"long, grand (taille)",LÔNG,adjectif,Min bror är väldigt lång.,Mon frère est très grand.
+192,kort,"court, petit (taille)",KORT,adjectif,Vi tog en kort paus i solen.,Nous avons fait une courte pause au soleil.
+193,ung,jeune,EUNG,adjectif,Hon är ung men mycket klok.,Elle est jeune mais très sage.
+194,hög,"haut, élevé",HEUG,adjectif,Det är ett högt berg.,C'est une haute montagne.
+195,varm,chaud,VARM,adjectif,Vattnet i sjön är varmt i dag.,L'eau du lac est chaude aujourd'hui.
+196,kall,froid,KALL,adjectif,Vintern i Sverige är lång och kall.,L'hiver en Suède est long et froid.
+197,dyr,cher,DUR,adjectif,Det är dyrt att bo i Stockholm.,C'est cher de vivre à Stockholm.
+198,att öppna,ouvrir,at EUPP-na,verbe,Kan du öppna fönstret lite?,Peux-tu ouvrir un peu la fenêtre ?
+199,att stänga,fermer,at STÈNG-a,verbe,Glöm inte att stänga dörren!,N'oublie pas de fermer la porte !
+200,en katt,un chat,èn KATT,nom,Vår katt sover i soffan.,Notre chat dort sur le canapé.
+201,en hund,un chien,èn HEUND,nom,Hunden vill gå ut nu.,Le chien veut sortir maintenant.
+202,en fågel,un oiseau,èn FÔ-gèl,nom,En liten fågel sitter i trädet.,Un petit oiseau est perché dans l'arbre.
+203,ett djur,un animal,èt YUR,nom,Vilket djur gillar du mest?,Quel animal préfères-tu ?
+204,ett träd,un arbre,èt TRÈD,nom,Det står ett gammalt träd i trädgården.,Il y a un vieil arbre dans le jardin.
+205,en blomma,une fleur,èn BLOUM-ma,nom,Jag köpte blommor till min mamma.,J'ai acheté des fleurs pour ma maman.
+206,en sol,un soleil,èn SOUL,nom,Solen skiner och himlen är blå.,Le soleil brille et le ciel est bleu.
+207,väder (ett),temps (météo),VÈ-dèr,nom,Vilket fint väder det är i dag!,Quel beau temps il fait aujourd'hui !
+208,regn (ett),pluie,RÈNGN,nom,Det kommer mycket regn i november.,Il tombe beaucoup de pluie en novembre.
+209,snö (en),neige,SNEU,nom,Barnen leker i snön hela dagen.,Les enfants jouent dans la neige toute la journée.
+210,en vinter,un hiver,èn VIN-tèr,nom,På vintern är det mörkt på eftermiddagen.,"En hiver, il fait nuit l'après-midi."
+211,en vår,un printemps,èn VÔR,nom,På våren kommer fåglarna tillbaka.,"Au printemps, les oiseaux reviennent."
+212,en sommar,un été,èn SOM-mar,nom,I sommar ska vi bada mycket.,"Cet été, nous allons beaucoup nous baigner."
+213,en höst,un automne,èn HEUST,nom,På hösten blir löven gula och röda.,"En automne, les feuilles deviennent jaunes et rouges."
+214,blå,bleu,BLÔ,adjectif,Den svenska flaggan är blå och gul.,Le drapeau suédois est bleu et jaune.
+215,gul,jaune,GUL,adjectif,Hon har en gul regnjacka.,Elle a un imperméable jaune.
+216,röd,rouge,REUD,adjectif,Många svenska hus är röda.,Beaucoup de maisons suédoises sont rouges.
+217,vit,blanc,VIT,adjectif,På vintern är allt vitt av snö.,"En hiver, tout est blanc de neige."
+218,svart,noir,SVART,adjectif,Jag dricker alltid mitt kaffe svart.,Je bois toujours mon café noir.
+219,grön,vert,GREUN,adjectif,Skogen är så grön i juni.,La forêt est si verte en juin.
+220,en färg,une couleur,èn FÈRY,nom,Vilken färg tycker du bäst om?,Quelle couleur préfères-tu ?
+221,hans,"son, sa (à lui)",HANNS,pronom,Hans fru kommer från Finland.,Sa femme vient de Finlande.
+222,hennes,"son, sa (à elle)",HÈN-nès,pronom,Hennes bil står utanför huset.,Sa voiture est garée devant la maison.
+223,vår,notre,VÔR,pronom,Det här är vår nya lägenhet.,Voici notre nouvel appartement.
+224,er,"votre, vous",ÉR,pronom,Är det här er hund?,C'est votre chien ?
+225,deras,leur,DÉ-ras,pronom,Deras barn går i samma skola.,Leurs enfants vont à la même école.
+226,honom,"le, lui (masculin)",HO-nomm,pronom,Jag träffade honom på festen.,Je l'ai rencontré à la fête.
+227,henne,"la, lui (féminin)",HÈN-nè,pronom,Har du pratat med henne i dag?,As-tu parlé avec elle aujourd'hui ?
+228,oss,nous (complément),OSS,pronom,Vill du följa med oss på bio?,Veux-tu venir au cinéma avec nous ?
+229,dem,"les, eux",DOMM,pronom,Jag ser dem varje sommar.,Je les vois chaque été.
+230,ett huvud,une tête,èt HU-veud,nom,Jag har ont i huvudet.,J'ai mal à la tête.
+231,ett hjärta,un cœur,èt YÈR-ta,nom,Mitt hjärta slår snabbt när jag springer.,Mon cœur bat vite quand je cours.
+232,ett öga,un œil,èt EU-ga,nom,Hon har stora blå ögon.,Elle a de grands yeux bleus.
+233,en hand,une main,èn HANND,nom,Glöm inte att tvätta händerna!,N'oublie pas de te laver les mains !
+234,en fot,un pied,èn FOUT,nom,Jag har ont i foten efter promenaden.,J'ai mal au pied après la promenade.
+235,en mun,une bouche,èn MEUNN,nom,Man pratar inte med mat i munnen.,On ne parle pas la bouche pleine.
+236,en kille,"un garçon, un gars",èn KIL-lè,nom,Killen i blå jacka är min bror.,Le garçon à la veste bleue est mon frère.
+237,en tjej,une fille (jeune femme),èn CHÈY,nom,Tjejerna spelar fotboll varje onsdag.,Les filles jouent au foot chaque mercredi.
+238,en förälder,un parent,èn feur-ÈL-dèr,nom,Mina föräldrar bor på landet.,Mes parents habitent à la campagne.
+239,en lärare,"un professeur, un enseignant",èn LÈ-ra-rè,nom,Vår lärare är mycket snäll.,Notre professeur est très gentil.
+240,en läkare,un médecin,èn LÈ-ka-rè,nom,Du borde gå till läkaren.,Tu devrais aller chez le médecin.
+241,en polis,"un policier, la police",èn pou-LIS,nom,Polisen kom snabbt till platsen.,La police est arrivée rapidement sur place.
+242,en kollega,un collègue,èn ko-LÉ-ga,nom,Jag äter lunch med mina kollegor.,Je déjeune avec mes collègues.
+243,att sitta,être assis,at SIT-ta,verbe,Vi sitter i soffan och pratar.,Nous sommes assis sur le canapé et nous parlons.
+244,att stå,"être debout, se trouver",at STÔ,verbe,Många människor står och väntar på bussen.,Beaucoup de gens attendent le bus debout.
+245,att ligga,"être couché, se trouver",at LIG-ga,verbe,Katten ligger och sover på sängen.,Le chat est couché sur le lit et dort.
+246,att springa,courir,at SPRING-a,verbe,Jag springer fem kilometer varje morgon.,Je cours cinq kilomètres chaque matin.
+247,att spela,jouer,at SPÉ-la,verbe,Min son spelar gitarr varje kväll.,Mon fils joue de la guitare chaque soir.
+248,att hitta,trouver,at HIT-ta,verbe,Jag kan inte hitta mina nycklar.,Je ne trouve pas mes clés.
+249,en nyckel,une clé,èn NUK-kèl,nom,Har du sett min nyckel någonstans?,As-tu vu ma clé quelque part ?
+250,en telefon,un téléphone,èn tè-lè-FÔN,nom,Min telefon är nästan död.,Mon téléphone n'a presque plus de batterie.
+251,att glömma,oublier,at GLEUM-ma,verbe,Jag glömde mitt paraply hemma.,J'ai oublié mon parapluie à la maison.
+252,att känna,"connaître, sentir",at CHÈN-na,verbe,Känner du min kusin Erik?,Tu connais mon cousin Erik ?
+253,att tänka,penser,at TÈN-ka,verbe,Jag tänker ofta på dig.,Je pense souvent à toi.
+254,ett liv,une vie,èt LIV,nom,Han har haft ett spännande liv.,Il a eu une vie passionnante.
+255,att träffa,"rencontrer, voir",at TRÈF-fa,verbe,Jag träffar mina vänner i kväll.,Je vois mes amis ce soir.
+256,att ringa,"appeler, téléphoner",at RING-a,verbe,Jag ringer dig i morgon.,Je t'appelle demain.
+257,att visa,montrer,at VI-sa,verbe,Kan du visa mig vägen?,Peux-tu me montrer le chemin ?
+258,att använda,utiliser,at ANN-vèn-da,verbe,Får jag använda din dator?,Je peux utiliser ton ordinateur ?
+259,en klocka,"une horloge, une montre",èn KLOK-ka,nom,Hur mycket är klockan nu?,Quelle heure est-il maintenant ?
+260,en film,un film,èn FILM,nom,Vi såg en bra film i går.,Nous avons vu un bon film hier.
+261,musik (en),musique,mu-SIK,nom,Jag lyssnar på musik på bussen.,J'écoute de la musique dans le bus.
+262,hemma,à la maison,HÈM-ma,adverbe,Jag stannar hemma i kväll och vilar.,Je reste à la maison ce soir pour me reposer.
+263,välkommen,bienvenu,VÈL-kom-mèn,adjectif,Välkommen till Sverige!,Bienvenue en Suède !
+264,ute,dehors,U-tè,adverbe,Barnen leker ute i snön.,Les enfants jouent dehors dans la neige.
+265,att stanna,"rester, s'arrêter",at STAN-na,verbe,Kan du stanna här en stund?,Peux-tu rester ici un moment ?
+266,att flytta,déménager,at FLUT-ta,verbe,Vi flyttar till Malmö i maj.,Nous déménageons à Malmö en mai.
+267,att handla,"faire les courses, acheter",at HANND-la,verbe,Jag ska handla mat efter jobbet.,Je vais faire les courses après le travail.
+268,att försöka,essayer,at feur-CHEU-ka,verbe,Jag ska försöka komma i tid.,Je vais essayer d'arriver à l'heure.
+269,att hoppas,espérer,at HOP-pas,verbe,Jag hoppas att du mår bra.,J'espère que tu vas bien.
+270,att berätta,raconter,at bè-RÈT-ta,verbe,Berätta mer om din resa!,Raconte-m'en plus sur ton voyage !
+271,en gång,une fois,èn GONG,nom,Jag har varit i Sverige en gång.,Je suis allé en Suède une fois.
+272,ett problem,un problème,èt prou-BLÉM,nom,Det är inget problem alls.,Ce n'est pas du tout un problème.
+273,en sak,une chose,èn SÂK,nom,Jag måste köpa några saker.,Je dois acheter quelques choses.
+274,en del,une partie,èn DÉL,nom,En del av huset är gammalt.,Une partie de la maison est ancienne.
+275,ett sätt,"une manière, une façon",èt SÈTT,nom,Det finns många sätt att lära sig.,Il y a beaucoup de façons d'apprendre.
+276,en person,une personne,èn pèr-SOUN,nom,Bordet är för fyra personer.,La table est pour quatre personnes.
+277,att lägga,"poser (à plat), mettre",at LÈG-ga,verbe,"Lägg nycklarna på bordet, tack.","Pose les clés sur la table, s'il te plaît."
+278,att sätta,"mettre, placer",at SÈT-ta,verbe,"Sätt på dig jackan, det är kallt!","Mets ta veste, il fait froid !"
+279,att hålla,tenir,at HOL-la,verbe,"Håll i mig, det är halt!","Tiens-moi, ça glisse !"
+280,att välja,choisir,at VÈL-ya,verbe,Det är svårt att välja en present.,C'est difficile de choisir un cadeau.
+281,bakom,derrière,BÂ-komm,préposition,Min cykel står bakom huset.,Mon vélo est derrière la maison.
+282,utan,sans,U-tan,préposition,Jag dricker kaffe utan socker.,Je bois du café sans sucre.
+283,mot,"vers, contre",MOUT,préposition,Det här tåget går mot Stockholm.,Ce train va vers Stockholm.
+284,trots,malgré,TROTS,préposition,Vi gick ut trots regnet.,Nous sommes sortis malgré la pluie.
+285,att,que (conjonction),AT,conjonction,Jag vet att du har rätt.,Je sais que tu as raison.
+286,eftersom,"puisque, parce que",ÈF-tèr-somm,conjonction,Jag stannar hemma eftersom jag är sjuk.,Je reste à la maison parce que je suis malade.
+287,medan,pendant que,MÉ-dan,conjonction,Jag lyssnar på radio medan jag lagar mat.,J'écoute la radio pendant que je cuisine.
+288,innan,"avant que, avant de",IN-nan,conjonction,Tvätta händerna innan du äter.,Lave-toi les mains avant de manger.
+289,så,"si, tellement, alors",SÔ,adverbe,Det är så vackert här!,C'est si beau ici !
+290,både,à la fois (både... och),BÔ-dè,conjonction,Hon talar både svenska och franska.,Elle parle à la fois suédois et français.
+291,än,que (comparaison),ÈNN,conjonction,Min bror är äldre än jag.,Mon frère est plus âgé que moi.
+292,kärlek (en),amour,CHÈR-lék,nom,Kärlek är det viktigaste i livet.,L'amour est la chose la plus importante dans la vie.
+293,en framtid,un avenir,èn FRAMM-tid,nom,Vad vill du göra i framtiden?,Que veux-tu faire à l'avenir ?
+294,ett slut,une fin,èt SLUT,nom,Filmen hade ett lyckligt slut.,Le film avait une fin heureuse.
+295,viktig,important,VIK-tig,adjectif,Det här mötet är mycket viktigt.,Cette réunion est très importante.
+296,intressant,intéressant,in-trè-SANNT,adjectif,Det var en intressant föreläsning.,C'était une conférence intéressante.
+297,nästa,prochain,NÈS-ta,adjectif,Vi går av på nästa hållplats.,Nous descendons au prochain arrêt.
+298,första,premier,FEUCH-ta,numéral,Det är min första gång i Sverige.,C'est ma première fois en Suède.
+299,rätt,"juste, correct",RÈTT,adjectif,Ditt svar är helt rätt!,Ta réponse est tout à fait juste !
+300,ett fel,"une erreur, une faute",èt FÉL,nom,"Förlåt, det var mitt fel.","Pardon, c'était ma faute."
+301,klar,"prêt, terminé",KLÂR,adjectif,Är du klar? Vi måste gå.,Tu es prêt ? Nous devons partir.
+302,snabb,rapide,SNABB,adjectif,Tåget är snabbare än bussen.,Le train est plus rapide que le bus.
+303,duktig,"doué, capable",DEUK-tig,adjectif,Du är väldigt duktig på svenska!,Tu es très doué en suédois !
+304,arg,"en colère, fâché",ARY,adjectif,Varför är du så arg på mig?,Pourquoi es-tu si fâché contre moi ?
+305,en semester,des vacances,èn sè-MÈS-tèr,nom,Vi åker på semester i juli.,Nous partons en vacances en juillet.
+306,en sjö,un lac,èn CHEU,nom,Vi badar i sjön varje morgon.,Nous nous baignons dans le lac chaque matin.
+307,ett hav,une mer,èt HÂV,nom,Vi bor bara fem minuter från havet.,Nous habitons à seulement cinq minutes de la mer.
+308,en skog,une forêt,èn SKOUG,nom,På hösten plockar vi svamp i skogen.,"En automne, nous cueillons des champignons dans la forêt."
+309,redan,déjà,RÉ-dann,adverbe,Har du redan ätit middag?,As-tu déjà dîné ?
+310,snart,bientôt,SNÂRT,adverbe,Jag hoppas att vi ses snart igen!,J'espère qu'on se reverra bientôt !
+311,igen,"de nouveau, encore",i-YÈNN,adverbe,Kan du säga det igen?,Peux-tu le redire ?
+312,fortfarande,"toujours, encore",FORT-fâ-rann-dè,adverbe,Han bor fortfarande hos sina föräldrar.,Il habite toujours chez ses parents.
+313,ganska,"assez, plutôt",GANN-ska,adverbe,Det är ganska kallt ute i dag.,Il fait assez froid dehors aujourd'hui.
+314,väldigt,"très, vraiment",VÈL-digt,adverbe,"Det var väldigt gott, tack!","C'était vraiment bon, merci !"
+315,verkligen,vraiment,VÈRK-li-yèn,adverbe,Jag gillar verkligen den här staden.,J'aime vraiment cette ville.
+316,faktiskt,en fait,FAK-tiskt,adverbe,Jag har faktiskt aldrig sett snö.,"En fait, je n'ai jamais vu de neige."
+317,ibland,parfois,i-BLANND,adverbe,Ibland tar jag cykeln till jobbet.,"Parfois, je vais au travail à vélo."
+318,tillsammans,ensemble,til-SAM-manns,adverbe,Vi lagar mat tillsammans på söndagar.,Nous cuisinons ensemble le dimanche.
+319,nästan,presque,NÈS-tann,adverbe,"Klockan är nästan tolv, jag är hungrig.","Il est presque midi, j'ai faim."
+320,äntligen,enfin,ÈNT-li-yèn,adverbe,Äntligen är det sommar och semester!,Enfin l'été et les vacances !
+321,tyvärr,malheureusement,tu-VÈRR,adverbe,Tyvärr kan jag inte komma i kväll.,"Malheureusement, je ne peux pas venir ce soir."
+322,gärna,volontiers,YÈR-na,adverbe,Jag hjälper dig gärna med flytten.,Je t'aide volontiers pour le déménagement.
+323,ändå,quand même,ÈNN-dô,adverbe,"Det regnade, men vi gick ut ändå.","Il pleuvait, mais nous sommes quand même sortis."
+324,därför,"c'est pourquoi, donc",DÈR-feur,adverbe,"Jag var sjuk, därför stannade jag hemma.","J'étais malade, c'est pourquoi je suis resté à la maison."
+325,sedan,"ensuite, puis",SÉ-dann,adverbe,"Först äter vi, sedan går vi ut.","D'abord on mange, ensuite on sort."
+326,först,"d'abord, en premier",FEUCHT,adverbe,Först måste jag dricka en kopp kaffe.,"D'abord, je dois boire une tasse de café."
+327,länge,longtemps,LÈNG-è,adverbe,Vi har väntat länge på dig.,Nous t'avons attendu longtemps.
+328,snabbt,"vite, rapidement",SNABBT,adverbe,"Kom snabbt, tåget går nu!","Viens vite, le train part !"
+329,tillbaka,"en arrière, de retour",til-BÂ-ka,adverbe,Jag kommer tillbaka om fem minuter.,Je reviens dans cinq minutes.
+330,man,on,MANN,pronom,Här får man inte röka.,"Ici, on n'a pas le droit de fumer."
+331,sig,"se, soi",SÈY,pronom,Han rakar sig varje morgon.,Il se rase chaque matin.
+332,själv,"soi-même, seul",CHÈLV,pronom,Jag gjorde det helt själv!,Je l'ai fait tout seul !
+333,någon,quelqu'un,NÔ-gonn,pronom,"Hallå, är det någon hemma?","Allô, il y a quelqu'un ?"
+334,ingen,"personne, aucun",ING-èn,pronom,Det är ingen i rummet.,Il n'y a personne dans la pièce.
+335,alla,"tous, tout le monde",AL-la,pronom,Alla i klassen gillar läraren.,Tout le monde dans la classe aime le professeur.
+336,allt,tout,ALLT,pronom,"Tack, allt går bra för mig.","Merci, tout va bien pour moi."
+337,ingenting,rien,ING-èn-ting,pronom,Jag har ingenting att göra i dag.,Je n'ai rien à faire aujourd'hui.
+338,varje,chaque,VAR-yè,pronom,Jag tränar varje tisdag och torsdag.,Je fais du sport chaque mardi et jeudi.
+339,samma,même,SAM-ma,pronom,Vi bor på samma gata.,Nous habitons dans la même rue.
+340,annan,autre,ANN-nann,pronom,Har du en annan färg?,Avez-vous une autre couleur ?
+341,många,"beaucoup de, nombreux",MÔNG-a,pronom,Det finns många turister i stan.,Il y a beaucoup de touristes en ville.
+342,vilken,"quel, lequel",VIL-kèn,pronom,Vilken buss ska jag ta?,Quel bus dois-je prendre ?
+343,en plats,"une place, un endroit",èn PLATS,nom,Finns det en ledig plats här?,Y a-t-il une place libre ici ?
+344,en idé,une idée,èn i-DÉ,nom,Det är en jättebra idé!,C'est une super idée !
+345,en känsla,"un sentiment, une sensation",èn CHÈNNS-la,nom,Det är en underbar känsla!,C'est une sensation merveilleuse !
+346,hjälp (en),aide,YÈLP,nom,Tack för hjälpen med flytten!,Merci pour l'aide pour le déménagement !
+347,en skillnad,une différence,èn CHILL-nad,nom,Vad är skillnaden mellan dem?,Quelle est la différence entre eux ?
+348,ett nummer,un numéro,èt NEUM-mèr,nom,Kan jag få ditt nummer?,Je peux avoir ton numéro ?
+349,en helg,un week-end,èn HÈLY,nom,Vad gjorde du i helgen?,Qu'as-tu fait ce week-end ?
+350,att mena,"vouloir dire, penser",at MÉ-na,verbe,Vad menar du med det?,Que veux-tu dire par là ?
+351,att betyda,signifier,at bè-TU-da,verbe,"Vad betyder ""fika"" på franska?",Que signifie « fika » en français ?
+352,att finnas,"exister, y avoir",at FIN-nas,verbe,Det finns ett kafé runt hörnet.,Il y a un café au coin de la rue.
+353,att låta,"laisser, avoir l'air (son)",at LÔ-ta,verbe,Det låter som en bra plan!,Ça a l'air d'être un bon plan !
+354,att lova,promettre,at LÔ-va,verbe,Jag lovar att ringa i kväll.,Je promets d'appeler ce soir.
+355,att kolla,"vérifier, regarder",at KOL-la,verbe,Kan du kolla om dörren är låst?,Peux-tu vérifier si la porte est fermée à clé ?
+356,att lyckas,réussir à,at LUK-kas,verbe,Till slut lyckades jag öppna dörren.,"Finalement, j'ai réussi à ouvrir la porte."
+357,att ändra,"changer, modifier",at ÈNN-dra,verbe,Vi måste ändra våra planer.,Nous devons changer nos plans.
+358,att följa,suivre,at FEUL-ya,verbe,Följ med mig till affären!,Viens avec moi au magasin !
+359,att jobba,"travailler, bosser",at YOB-ba,verbe,Jag jobbar hemifrån på måndagar.,Je travaille de chez moi le lundi.
+360,att önska,souhaiter,at EUNN-ska,verbe,Vi önskar dig en god jul!,Nous te souhaitons un joyeux Noël !
+361,att hinna,avoir le temps de,at HIN-na,verbe,Jag hinner inte äta frukost i dag.,Je n'ai pas le temps de prendre le petit-déjeuner aujourd'hui.
+362,att orka,avoir la force de,at OR-ka,verbe,Jag orkar inte gå längre.,Je n'ai plus la force de marcher.
+363,att bruka,avoir l'habitude de,at BRU-ka,verbe,Jag brukar dricka te på kvällen.,J'ai l'habitude de boire du thé le soir.
+364,att hända,"arriver, se passer",at HÈNN-da,verbe,Vad hände på festen i går?,Que s'est-il passé à la fête hier ?
+365,att bjuda,"inviter, offrir",at BYU-da,verbe,Jag bjuder på kaffe i dag!,C'est moi qui offre le café aujourd'hui !
