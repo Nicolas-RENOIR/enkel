@@ -307,6 +307,7 @@
     var url = audioUrl(day, kind, text);
     if (!url) { speak(text, rate); return; }
     if (synth && (synth.speaking || synth.pending)) synth.cancel();
+    preferMediaPlayback();
     if (!audioEl) audioEl = new Audio();
     audioEl.pause();
     audioEl.src = url;
@@ -330,8 +331,19 @@
     return u;
   }
 
+  /* Sur iPhone, la synthèse vocale suit le bouton « silencieux » comme une sonnerie.
+   * Safari/iOS 17+ permet de demander la catégorie « média » (comme une vidéo),
+   * qui n'est pas coupée par le mode silencieux. Sans effet ailleurs. */
+  function preferMediaPlayback() {
+    try {
+      var session = global.navigator && global.navigator.audioSession;
+      if (session && session.type !== 'playback') session.type = 'playback';
+    } catch (e) { /* non pris en charge */ }
+  }
+
   function speak(text, rate) {
     if (!synth || !text || !svVoice) return; // jamais de lecture avec une voix non suédoise
+    preferMediaPlayback();
     var u = makeUtterance(text, rate);
     if (synth.speaking || synth.pending) {
       // cancel() suivi immédiatement de speak() fait taire certains navigateurs Android :
@@ -363,6 +375,23 @@
     updateVoiceUI();
   }
 
+  /** Petit fichier WAV (bip de 0,4 s à 660 Hz) encodé en data URI, pour le diagnostic. */
+  function beepDataUri() {
+    var rate = 22050, n = Math.floor(rate * 0.4), bytes = [];
+    function u32(v) { bytes.push(v & 255, (v >> 8) & 255, (v >> 16) & 255, (v >> 24) & 255); }
+    function u16(v) { bytes.push(v & 255, (v >> 8) & 255); }
+    function str(t) { for (var i = 0; i < t.length; i++) bytes.push(t.charCodeAt(i)); }
+    str('RIFF'); u32(36 + n * 2); str('WAVE'); str('fmt '); u32(16); u16(1); u16(1); u32(rate); u32(rate * 2); u16(2); u16(16);
+    str('data'); u32(n * 2);
+    for (var i = 0; i < n; i++) {
+      var env = Math.min(1, i / 400, (n - i) / 400);
+      u16(Math.round(Math.sin(2 * Math.PI * 660 * i / rate) * 12000 * env) & 0xffff);
+    }
+    var bin = '';
+    for (var j = 0; j < bytes.length; j++) bin += String.fromCharCode(bytes[j]);
+    return 'data:audio/wav;base64,' + btoa(bin);
+  }
+
   /* ---------- Diagnostic audio : ajouter ?voix à l'adresse ---------- */
   (function setupVoiceDiagnostic() {
     var params = new URLSearchParams(global.location.search);
@@ -384,7 +413,8 @@
     function refresh() {
       var lines = ['Navigateur : ' + navigator.userAgent,
         'Fichiers audio du site : ' + (audioManifest ? 'oui, voix ' + audioManifest.voice + ' (' + Object.keys(audioManifest.files || {}).length + ' fichiers)' : 'non'),
-        'speechSynthesis : ' + (synth ? 'oui' : 'NON')];
+        'speechSynthesis : ' + (synth ? 'oui' : 'NON'),
+        'audioSession (iOS 17+) : ' + (navigator.audioSession ? navigator.audioSession.type : 'non pris en charge')];
       if (synth) {
         var voices = synth.getVoices() || [];
         lines.push('Voix disponibles : ' + voices.length);
@@ -409,7 +439,20 @@
     btnVoice.addEventListener('click', function () { test(true); });
     btnLang.addEventListener('click', function () { test(false); });
     panel.appendChild(title); panel.appendChild(info);
-    panel.appendChild(btnVoice); panel.appendChild(btnLang); panel.appendChild(log);
+    // Bip via le lecteur audio (pas la synthèse) : s'il sonne alors que la voix reste muette,
+    // c'est le mode silencieux de l'iPhone qui coupe la synthèse vocale.
+    var btnBeep = document.createElement('button');
+    btnBeep.type = 'button';
+    btnBeep.textContent = 'Tester un bip (lecteur audio)';
+    btnBeep.addEventListener('click', function () {
+      preferMediaPlayback();
+      var a = new Audio(beepDataUri());
+      line('→ bip');
+      a.onended = function () { line('■ fin du bip'); };
+      var p = a.play();
+      if (p && p.catch) p.catch(function (e) { line('✖ bip : ' + (e && e.name)); });
+    });
+    panel.appendChild(btnVoice); panel.appendChild(btnLang); panel.appendChild(btnBeep); panel.appendChild(log);
     document.querySelector('main').appendChild(panel);
     refresh();
     if (synth && typeof synth.addEventListener === 'function') synth.addEventListener('voiceschanged', refresh);

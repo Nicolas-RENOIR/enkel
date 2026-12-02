@@ -129,7 +129,9 @@ Si le dossier `audio/` est absent, le site se rabat sur la synthèse vocale de l
 
 ### Synthèse vocale de l'appareil (repli)
 
-Le bouton 🔊 utilise la synthèse vocale du navigateur (Web Speech API), uniquement avec une voix suédoise. S'il n'y en a pas sur l'appareil, les boutons sont masqués et seule la transcription écrite reste : le site ne lit jamais avec une voix d'une autre langue. Pour voir quelles voix votre appareil propose, ajoutez `?voix` à l'adresse du site. Pour avoir une voix suédoise : sur iPhone/Mac, *Réglages > Accessibilité > Contenu énoncé > Voix > Suédois* ; sur Android, installez le suédois dans les paramètres de synthèse vocale de Google ; sur Windows, ajoutez la langue suédoise (avec la voix) dans *Paramètres > Heure et langue*.
+Le bouton 🔊 utilise la synthèse vocale du navigateur (Web Speech API), uniquement avec une voix suédoise. S'il n'y en a pas sur l'appareil, les boutons sont masqués et seule la transcription écrite reste : le site ne lit jamais avec une voix d'une autre langue. Pour voir quelles voix votre appareil propose, ajoutez `?voix` à l'adresse du site.
+
+**Pas de son sur iPhone ?** Sur iOS, la synthèse vocale est coupée par le mode silencieux, comme une sonnerie, alors que la musique et les vidéos ne le sont pas. Désactivez le mode silencieux (bouton latéral ou bouton Action) et montez le volume. Le site demande à iOS 17 et plus de traiter le son comme un média, mais ça ne suffit pas sur toutes les versions. Les fichiers audio de `audio/`, eux, sonnent même en mode silencieux. Pour avoir une voix suédoise : sur iPhone/Mac, *Réglages > Accessibilité > Contenu énoncé > Voix > Suédois* ; sur Android, installez le suédois dans les paramètres de synthèse vocale de Google ; sur Windows, ajoutez la langue suédoise (avec la voix) dans *Paramètres > Heure et langue*.
 
 ## Choix des mots
 
