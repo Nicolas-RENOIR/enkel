@@ -21,8 +21,16 @@
   </div>
 
   <header class="site-header">
-    <p class="brand"><span class="flag" aria-hidden="true"></span><span lang="sv">Ett ord om dagen</span></p>
-    <p class="tagline">Un mot suédois par jour</p>
+    <div class="brand-block">
+      <p class="brand"><span class="flag" aria-hidden="true"></span><span lang="sv">Ett ord om dagen</span></p>
+      <p class="tagline">Un mot suédois par jour</p>
+    </div>
+
+    <!-- Compte à rebours -->
+    <div id="countdown" class="countdown" hidden aria-live="off">
+      <p id="countdown-label" class="countdown-label">Prochain mot dans</p>
+      <p id="countdown-time" class="countdown-time">--:--:--</p>
+    </div>
   </header>
 
   <main class="main">
@@ -74,12 +82,6 @@
       <p class="intro-text">Bravo d'être allé jusqu'au bout. Retrouvez ci-dessous le récapitulatif complet pour réviser.</p>
     </section>
 
-    <!-- Compte à rebours -->
-    <section id="countdown" class="countdown" hidden aria-live="off">
-      <p id="countdown-label" class="countdown-label">Prochain mot dans</p>
-      <p id="countdown-time" class="countdown-time">--:--:--</p>
-    </section>
-
     <!-- Mots précédents / récapitulatif -->
     <section id="history" class="history" hidden>
       <details id="history-details">
@@ -91,8 +93,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>Prononciation approximative pour francophones&nbsp;: <strong>MAJUSCULES</strong> = syllabe accentuée, <em>ch</em> = son chuinté, <em>y</em> = « y » de <em>yeux</em>, <em>eu</em> = ö, <em>ô</em> = å, <em>è</em> = ä.</p>
-    <p>Un nouveau mot à 00:00, heure de Stockholm. Mots choisis d'après la liste de fréquence <a href="https://spraakbanken.gu.se/en/resources/kelly" rel="noopener">Kelly</a> (Språkbanken).</p>
+    <p>Mots choisis d'après la liste de fréquence <a href="https://spraakbanken.gu.se/en/resources/kelly" rel="noopener">Kelly</a> (Språkbanken).</p>
   </footer>
 
   <script src="app.js"></script>
